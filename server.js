@@ -5,6 +5,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 const porta = 3000;
+
 const conexao = mysql.createPool({
     host: "localhost",
     user: "root",
